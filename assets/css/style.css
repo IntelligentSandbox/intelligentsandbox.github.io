@@ -121,7 +121,7 @@ main {
   height: 100%;
 }
 
-.project:hover .project-card {
+a.project:hover .project-card {
   transform: translateY(-4px);
   box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
 }
@@ -154,6 +154,16 @@ main {
   font-weight: 600;
   color: #000;
   margin: 0 0 4px 0;
+}
+
+.badge {
+  margin-left: 4px;
+  padding: 1px 8px;
+  border: 1px solid #ddd;
+  border-radius: 999px;
+  color: #666;
+  font-size: 0.75rem;
+  font-weight: 500;
 }
 
 .project-desc {
